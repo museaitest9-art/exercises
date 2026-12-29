@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "4.3",
+  "versionCode": 18,
+  "versionName": "4.4",
   "apkUrl": "https://raw.githubusercontent.com/museaitest9-art/exercises/main/exercises.apk.b64",
-  "changelogAr": "تنبيهات أنيقة جوه التطبيق بدل النوافذ القديمة: رسالة صغيرة تظهر وتختفي عند الحفظ أو أي خطأ، ونافذة تأكيد مصممة قبل المسح.",
-  "changelogEn": "Polished in-app toasts instead of old popups: a small message appears and fades on save or error, plus a designed confirmation before deleting."
+  "changelogAr": "صورة غلاف لكل فيديو تمرين، تبويبة تقدمي فيها كل إحصائياتك وتقويمك وأرقامك، بياناتي للإعدادات بس، مظهر داكن/فاتح، تسجيل دخول ومزامنة سحابية بالإيميل أو جوجل، وشريط تقدم حقيقي أثناء تنزيل التحديث. شلنا حاسبة الأقراص والنسخ الاحتياطي اليدوي.",
+  "changelogEn": "Cover image for every exercise video, all your stats/calendar/records in My Progress, Profile for settings only, dark/light appearance, email/Google sign-in with cloud sync, and a real progress bar while downloading updates. Plate calculator and manual backup removed."
 }
