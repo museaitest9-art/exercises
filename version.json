@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "4.5",
+  "versionCode": 20,
+  "versionName": "4.6",
   "apkUrl": "https://raw.githubusercontent.com/museaitest9-art/exercises/main/exercises.apk.b64",
-  "changelogAr": "صورة غلاف لكل فيديو تمرين، تبويبة تقدمي فيها كل إحصائياتك وتقويمك وأرقامك، بياناتي للإعدادات بس، مظهر داكن/فاتح، تسجيل دخول ومزامنة سحابية بالإيميل أو جوجل، شريط تقدم حقيقي أثناء تنزيل التحديث، واسم برنامج PPL مكتوب كامل (Push Pull Legs). شلنا حاسبة الأقراص والنسخ الاحتياطي اليدوي.",
-  "changelogEn": "Cover image for every exercise video, all your stats/calendar/records in My Progress, Profile for settings only, dark/light appearance, email/Google sign-in with cloud sync, a real progress bar while downloading updates, and PPL spelled out (Push Pull Legs). Plate calculator and manual backup removed."
+  "changelogAr": "21 فيديو تمرين جديد بحركة مظبوطة وخطوط على العضلات الشغالة وعلامة زاوية الأداء، إيصال بعد تسجيل الأوزان وتاريخ كل تمرين وعدادات جوه التمرين، تسجيل دخول بفيسبوك وصورة حسابك في بياناتي، قسم عن التطبيق وحقوق النشر، وحالة التحديث بقت محدّث ✓.",
+  "changelogEn": "21 new exercise videos with correct form, muscle lines and form-angle markers, a receipt after logging weights with per-exercise history and in-exercise timers, Facebook sign-in with your account photo in Profile, an About/copyright section, and an Up to date check."
 }
