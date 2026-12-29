@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "4.2",
+  "versionCode": 17,
+  "versionName": "4.3",
   "apkUrl": "https://raw.githubusercontent.com/museaitest9-art/exercises/main/exercises.apk.b64",
-  "changelogAr": "صفحة شخصية منظمة: إحصائياتك وتقويم أيام التدريب وآخر جلساتك وأرقامك القياسية، وزرار تحديث من جوه التطبيق ينزّل النسخ الجديدة من غير تثبيت يدوي كل مرة.",
-  "changelogEn": "Organized profile page with your stats, training-days calendar, recent sessions and personal records, plus an in-app update button that downloads new versions without manual installs."
+  "changelogAr": "تنبيهات أنيقة جوه التطبيق بدل النوافذ القديمة: رسالة صغيرة تظهر وتختفي عند الحفظ أو أي خطأ، ونافذة تأكيد مصممة قبل المسح.",
+  "changelogEn": "Polished in-app toasts instead of old popups: a small message appears and fades on save or error, plus a designed confirmation before deleting."
 }
